@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <a href="https://medicine.yale.edu/diagnosticradiology/">Department of Radiology &amp; Biomedical Imaging</a> · <a href="https://www.yale.edu/">Yale University</a>
+subtitle: <a href="https://medicine.yale.edu/radiology-biomedical-imaging/">Department of Radiology &amp; Biomedical Imaging</a> · <a href="https://www.yale.edu/">Yale University</a>
 
 profile:
   align: right
@@ -21,7 +21,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a Postdoctoral Associate in the [Department of Radiology & Biomedical Imaging](https://medicine.yale.edu/diagnosticradiology/) at [Yale School of Medicine](https://medicine.yale.edu/), New Haven, CT, where I work on PET image reconstruction. Before joining Yale, I was a postdoctoral researcher at [LaTIM](https://latim.univ-brest.fr/), [Université de Bretagne Occidentale](https://www.univ-brest.fr/) in Brest, France. My work lies at the intersection of **medical imaging physics**, **inverse problems**, and **machine learning**.
+I am a Postdoctoral Associate in the [Department of Radiology & Biomedical Imaging](https://medicine.yale.edu/radiology-biomedical-imaging/) at [Yale School of Medicine](https://medicine.yale.edu/), New Haven, CT, where I work on PET image reconstruction. Before joining Yale, I was a postdoctoral researcher at [LaTIM](https://latim.univ-brest.fr/), [Université de Bretagne Occidentale](https://www.univ-brest.fr/) in Brest, France. My work lies at the intersection of **medical imaging physics**, **inverse problems**, and **machine learning**.
 
 I am particularly interested in scalable generative priors for three-dimensional reconstruction, direct PET reconstruction from detector measurements, positron-range correction, and physics-informed learning. My current research explores diffusion and flow models for PET, CT, and MRI at clinical volume sizes.
 

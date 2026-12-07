@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined the <a href="https://medicine.yale.edu/diagnosticradiology/">Department of Radiology &amp; Biomedical Imaging</a> at <strong>Yale School of Medicine</strong> as a Postdoctoral Associate, working on PET image reconstruction, after completing my postdoc at LaTIM in October 2026.
+Joined the <a href="https://medicine.yale.edu/radiology-biomedical-imaging/">Department of Radiology &amp; Biomedical Imaging</a> at <strong>Yale School of Medicine</strong> as a Postdoctoral Associate, working on PET image reconstruction.
